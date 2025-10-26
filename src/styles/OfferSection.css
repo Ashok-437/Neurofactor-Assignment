@@ -1,0 +1,144 @@
+/* ------------------- Section Container Styling ------------------- */
+.offer-section {
+  background-color: #000000; /* Deep black background */
+  color: #ffffff; /* White text */
+  padding: 80px 60px; /* Adjust padding as needed */
+  text-align: center;
+}
+
+.offer-subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+  color: #FFF4E3;
+}
+
+.offer-main-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 3.5em;
+  font-style: italic;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 50px;
+}
+.offer-main-title span {
+  color: #CCAD64;
+}
+
+/* ------------------- Offer Cards Container ------------------- */
+.offer-cards-container {
+  display: flex;
+  flex-direction: column; 
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto; 
+}
+
+/* ------------------- Individual Offer Card Styling ------------------- */
+.offer-card {
+  position: relative;
+  overflow: hidden;
+  min-height: 400px;
+  display: flex;
+  align-items: flex-end;
+  text-align: left;
+  animation: slideInUp 0.8s ease-out forwards; 
+  opacity: 0;
+  padding-bottom: 50px;
+  padding-left: 50px;
+}
+
+.offer-card-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.offer-card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.1) 50%, rgba(0, 0, 0, 0) 100%);
+}
+
+.offer-card-content {
+  position: relative;
+  z-index: 2;
+  padding: 30px; 
+  max-width: 50%; 
+  color: #FFF4E3;
+}
+
+.offer-card-title {
+  font-family: 'Montserrat', sans-serif;
+  font-style: italic;
+  font-size: 3.5em; /* Large title for cards */
+  font-weight: 700;
+  margin: 0 0 15px 0;
+}
+
+.offer-card-description {
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #cccccc; /* Slightly lighter text for readability */
+}
+
+/* ------------------- Performance-First Animations ------------------- */
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px); /* Animate using transform for GPU acceleration */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ------------------- Responsiveness (Mobile) ------------------- */
+@media (max-width: 768px) {
+  .offer-section {
+    padding: 60px 20px; /* Smaller padding on mobile */
+  }
+
+  .offer-main-title {
+    font-size: 2.5em; /* Smaller title on mobile */
+    margin-bottom: 40px;
+  }
+
+  .offer-card {
+    min-height: 300px; /* Adjust card height for smaller screens */
+  }
+
+  .offer-card-content {
+    padding: 20px;
+    max-width: 85%; /* Allow content to take more width on small screens */
+  }
+
+  .offer-card-title {
+    font-size: 2.5em; /* Smaller card title on mobile */
+  }
+
+  .offer-card-description {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .offer-main-title {
+    font-size: 2em;
+  }
+  .offer-card-title {
+    font-size: 2em;
+  }
+}

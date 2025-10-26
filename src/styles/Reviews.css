@@ -1,0 +1,136 @@
+/* Custom Fonts (Assuming they are imported in your main index.html or another CSS file) */
+
+.reviews-section-container {
+  background-color: #000; /* --bg-dark */
+  padding: 80px 20px;
+  color: #FFF4E3;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.reviews-subtitle {
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.reviews-main-title {
+    font-family: 'Montserrat', sans-serif;
+    color: #fff;
+    font-size: 3.5em;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 0 0 60px;
+}
+
+.reviews-main-title span{
+    color: #CCAD64;
+}
+
+.carousel-viewport-reviews {
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.carousel-track-reviews {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.review-card {
+  flex: 0 0 calc(100% / 3 - 20px); 
+  margin: 0 10px; 
+  background-color: #1a1a1a;
+  padding: 30px;
+  border-radius: 2px;
+  text-align: left;
+  min-height: 250px; 
+  box-sizing: border-box;
+}
+
+
+.review-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.review-avatar-placeholder {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #555;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.reviewer-name {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #fff;
+}
+
+.review-time {
+  font-size: 0.8rem;
+  color: #FFF4E3; 
+}
+
+.rating-stars {
+  margin-bottom: 15px;
+  display: flex;
+}
+
+.star-icon {
+  margin-right: 10px;
+  color: #CCAD64;
+}
+
+.review-text {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #FFF4E3; 
+}
+
+.reviews-navigation {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.nav-arrow {
+  background-color: transparent;
+  border: 2px solid #CCAD64;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #CCAD64;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.nav-arrow:hover {
+  border-color: #CCAD64;
+}
+
+
+@media (max-width: 992px) {
+  .review-card {
+    flex: 0 0 calc(50% - 20px);
+  }
+}
+
+@media (max-width: 600px) {
+  .reviews-main-title {
+    font-size: 3rem;
+  }
+  .review-card {
+    flex: 0 0 calc(100% - 20px);
+  }
+}

@@ -1,0 +1,154 @@
+/* ------------------- Section Container Styling ------------------- */
+.menu-showcase {
+  padding: 80px 60px;
+  background: #000000; 
+  color: #ffffff; 
+  text-align: center;
+}
+
+.subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+  color: #FFF4E3;
+}
+
+.section-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 3.5em;
+  font-style: italic;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 50px;
+}
+
+/* ------------------- Grid Layout ------------------- */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto 50px auto;
+}
+
+/* ------------------- Menu Card Styling ------------------- */
+.menu-card-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.5s ease-out; 
+}
+
+.card-image-wrapper {
+  position: relative;
+  height: 100%;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease-out; 
+}
+
+.card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgb(0, 0, 0), rgba(0, 0, 0, 0));
+  z-index: 1;
+}
+
+.card-content {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  color: white;
+  padding: 0 20px;
+}
+
+.card-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.7em;
+  font-weight: 700;
+  margin: 0 0 15px 0;
+  color: #FFF4E3;
+  transition: transform 0.3s ease; 
+}
+
+
+.btn-card-link {
+  background: transparent;
+  border: none;
+  color: #CCAD64;
+  padding: 8px 18px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  cursor: pointer;
+  opacity: 0; 
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease; 
+}
+
+/* ------------------- Performance Hover Effects ------------------- */
+
+.menu-card-item:hover .card-image {
+  transform: scale(1.05); 
+}
+.menu-card-item:hover .card-title {
+  color: #CCAD64;
+}
+
+.menu-card-item:hover .btn-card-link {
+  opacity: 1; 
+  transform: translateY(0); 
+}
+
+/* ------------------- Full Menu Button Styling ------------------- */
+.btn-menu-container{
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  padding-top: 2rem;
+}
+.btn-menu {
+  background: #CCAD64;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: #000000;
+  border: solid 1px #CCAD64;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: opacity 0.3s ease;
+}
+
+.btn-menu:hover {
+  background: #c29a3c;
+}
+
+/* ------------------- Responsiveness (Mobile) ------------------- */
+@media (max-width: 900px) {
+  .menu-grid {
+    /* Collapse to 1 column on smaller screens */
+    grid-template-columns: 1fr; 
+  }
+
+  .menu-showcase {
+    padding: 60px 20px;
+  }
+  
+  .section-title {
+    font-size: 2.5em;
+  }
+}

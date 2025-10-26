@@ -1,0 +1,115 @@
+/* ------------------- Global/Wrapper Styles ------------------- */
+.header-wrapper {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  z-index: 1000; 
+  font-family: 'Poppins', sans-serif; 
+}
+
+/* ------------------- 1. Top Bar Styling ------------------- */
+.top-bar {
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #ffffff;
+  font-size: 13px;
+  padding: 8px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-bar-left {
+  margin-right: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.top-bar-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+/* ------------------- 2. Main Navbar Styling ------------------- */
+.main-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 60px;
+}
+
+.nav-logo-container {
+  flex-grow: 1; 
+  display: flex;
+  justify-content: center;
+}
+
+.nav-logo {
+  height: 101px;
+  width: 177px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+  font-weight: 500;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ffffff; 
+  transition: color 0.3s ease;
+  padding: 5px 0;
+}
+
+.nav-links a:hover {
+  color: #c29a3c;
+
+}
+
+/* Book Table Button */
+.btn-book-table {
+  background: #CCAD64;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: #000000; /* Black text on the button */
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: opacity 0.3s ease;
+
+}
+
+.btn-book-table:hover {
+  background: #c29a3c;
+}
+
+
+
+/* ------------------- Responsiveness (Mobile) ------------------- */
+@media (max-width: 768px) {
+  .top-bar {
+    display: none;
+  }
+
+  .main-navbar {
+    padding: 10px 20px;
+  }
+
+  .nav-links {
+    display: none; /* Hide links and show a hamburger menu in a real app */
+  }
+
+  .nav-logo-container {
+    justify-content: flex-start;
+  }
+}
