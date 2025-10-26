@@ -1,6 +1,5 @@
-import React, { useEffect, useState } from "react";
 import "../styles/TopPicks.css";
-import { MoveLeft, MoveRight } from "lucide-react";
+import { MoveRight } from "lucide-react";
 
 const monthlyHighlights = [
   {

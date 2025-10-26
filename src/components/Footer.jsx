@@ -32,23 +32,23 @@ const Footer = () => {
         </div>
 
         <div className="footer-socials">
-          <a href=""className="social-icon-link">
+          <a href="https://www.instagram.com/"className="social-icon-link">
             <FaInstagram  size={30} />
           </a>
           <a
-            href=""
+            href="https://www.tripadvisor.in/"
             className="social-icon-link"
           >
             <FaTripadvisor  size={30} />
           </a>
           <a
-            href=""
+            href="https://www.google.com/"
             className="social-icon-link"
           >
             <FaGoogle size={28}/>
           </a>
           <a
-            href=""
+            href="https://www.facebook.com/"
             className="social-icon-link"
           >
             <FaFacebook  size={30} />

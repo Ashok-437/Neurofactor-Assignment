@@ -1,6 +1,6 @@
 import React from 'react';
 import '../styles/FollowUs.css';
-import { Instagram } from 'lucide-react'; 
+import { FaInstagram } from "react-icons/fa";
 
 const galleryImages = [
   { src: '/images/gallery1.png', alt: 'Exterior of a restaurant at dusk' },
@@ -22,10 +22,10 @@ const FollowUs = () => {
           <h2 className="follow-us-main-title">follow us</h2>
         </div>
         <a 
-          href=""
+          href="https://www.instagram.com/"
           className="instagram-button"
         >
-          <Instagram size={20} />
+          <FaInstagram size={20} />
           <span>CHECK OUT OUR INSTAGRAM</span>
         </a>
       </div>
